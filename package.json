@@ -1,0 +1,30 @@
+{
+  "name": "alight-motion-replica",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "workspaces": [
+    "packages/*",
+    "apps/*"
+  ],
+  "scripts": {
+    "check:lines": "node scripts/check-max-lines.mjs",
+    "test:motion": "npm --workspace=apps/motion test",
+    "build:motion": "npm --workspace=apps/motion run build",
+    "build:paint": "npm --workspace=apps/paint run build"
+  },
+  "dependencies": {
+    "lucide-react": "^1.16.0",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1"
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.2",
+    "@types/react": "^18.3.18",
+    "@types/react-dom": "^18.3.5",
+    "@vitejs/plugin-react": "^4.3.4",
+    "typescript": "^5.7.2",
+    "vite": "^6.0.7",
+    "vitest": "^2.1.8"
+  }
+}
